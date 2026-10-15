@@ -19,7 +19,7 @@
         "nunomaduro/collision": "^6.2",
         "orchestra/testbench": "^7.0",
         "phpunit/phpunit": "^9.5",
-        "ringierimu/ringier-code-style": "^0.6"
+        "ringierimu/ringier-code-style": "^1"
     },
     "minimum-stability": "dev",
     "prefer-stable": true,
@@ -54,8 +54,7 @@
             "@dump-code-style-configs"
         ],
         "dump-code-style-configs": [
-            "vendor/bin/ringier-code-style config:dump --pint --php-cs-fixer --phpcs --force --quiet",
-            "vendor/bin/ringier-code-style config:dump --styleci --quiet"
+            "vendor/bin/ringier-code-style config:dump --workflow --all --force --quiet"
         ],
         "post-autoload-dump": [
             "@php ./vendor/bin/testbench package:discover --ansi"
