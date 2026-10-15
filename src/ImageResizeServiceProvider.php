@@ -15,7 +15,7 @@ class ImageResizeServiceProvider extends ServiceProvider
             [
                 __DIR__ . '/../config/config.php' => config_path('imageresize.php'),
             ],
-            'config'
+            'config',
         );
     }
 
@@ -26,7 +26,7 @@ class ImageResizeServiceProvider extends ServiceProvider
     {
         $this->mergeConfigFrom(
             __DIR__ . '/../config/config.php',
-            'imageresize'
+            'imageresize',
         );
 
         $this->app->singleton(
@@ -42,9 +42,9 @@ class ImageResizeServiceProvider extends ServiceProvider
 
                 return new ImageResize(
                     $config['url'],
-                    $config['key']
+                    $config['key'],
                 );
-            }
+            },
         );
         $this->app->alias(ImageResize::class, 'imageresize');
     }
