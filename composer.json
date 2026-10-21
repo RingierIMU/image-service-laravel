@@ -11,7 +11,7 @@
     ],
     "homepage": "https://github.com/RingierIMU/image-service-laravel",
     "require": {
-        "php": ">= 7.3",
+        "php": "^8.4",
         "illuminate/support": ">= 6.0",
         "ringierimu/image-service-php": "^2.0"
     },
