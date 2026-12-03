@@ -16,9 +16,9 @@
         "ringierimu/image-service-php": "^2.0"
     },
     "require-dev": {
-        "nunomaduro/collision": "^6.2",
-        "orchestra/testbench": "^7.0",
-        "phpunit/phpunit": "^9.5",
+        "nunomaduro/collision": "^8.9",
+        "orchestra/testbench": "^11.3",
+        "phpunit/phpunit": "^13.4",
         "ringierimu/ringier-code-style": "^1"
     },
     "minimum-stability": "dev",
